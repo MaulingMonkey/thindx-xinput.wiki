@@ -1,4 +1,4 @@
-## ~~????-??-??~~ (not yet released)
+<h2>~~????-??-??~~ (not yet released)</h2>
 ~~docs.rs~~ •
 ~~crates.io~~ •
 github [tree](https://github.com/MaulingMonkey/thindx-xinput/tree/master),
