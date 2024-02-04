@@ -1,4 +1,5 @@
-<h2><strike>????-??-??<strike> (not yet released)</h2>
+<h2><strike>????-??-??<strike> (not yet released)
+</h2>
 
 ~~docs.rs~~ •
 ~~crates.io~~ •
