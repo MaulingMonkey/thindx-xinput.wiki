@@ -3,7 +3,15 @@
 ~~crates.io~~ •
 github [tree](https://github.com/MaulingMonkey/thindx-xinput/tree/master),
 ~~release~~,
-[commits](https://github.com/MaulingMonkey/thindx-xinput/compare/0.0.0-2024-01-20...master)
+[commits](https://github.com/MaulingMonkey/thindx-xinput/compare/0.0.0-2024-02-04...master)
+*    ...
+
+## 2024-02-04
+[docs.rs](https://docs.rs/thindx-xinput/0.0.0-2024-02-04/) •
+[crates.io](https://crates.io/crates/thindx-xinput/0.0.0-2024-02-04) •
+github [tree](https://github.com/MaulingMonkey/thindx-xinput/tree/0.0.0-2024-02-04),
+[release](https://github.com/MaulingMonkey/thindx-xinput/releases/tag/0.0.0-2024-02-04),
+[commits](https://github.com/MaulingMonkey/thindx-xinput/compare/0.0.0-2024-01-20...0.0.0-2024-02-04)
 *   Introduced [`%THINDX_XINPUT%`](crate::_doc::versions) (build-time &amp; runtime), used it to vastly improve test coverage.
 *   Introduced [features](crate::_doc::features): `"undocumented"`, `"winapi-0-x"`, `"windows-0-xx"`, `"windows-sys-0-xx"`
 *   Lots of improved documentation
