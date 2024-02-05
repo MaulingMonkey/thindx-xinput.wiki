@@ -43,6 +43,7 @@ github [tree](https://github.com/MaulingMonkey/thindx-xinput/tree/0.0.0-2024-01-
 *   Forked from <code>[thindx]</code>, culled a lot of code
 *   Bumped MSRV from 1.64.0 → 1.71.0 for automatic debug visualizers
 *   ~~[`Guid`](https://docs.rs/thindx/0.0.0-unsound.5/thindx/struct.Guid.html)~~ → [`DSoundAudioDeviceGuid`](https://docs.rs/thindx-xinput/0.0.0-2024-01-17b/xinput/struct.DSoundAudioDeviceGuid.html)
+*   ~~<code>[THINERR](https://docs.rs/thindx/0.0.0-unsound.5/thindx/errors/THINERR/index.html)::*</code>~~ (`HRESULT`s) → <code>[xinput](https://docs.rs/thindx-xinput/0.0.0-2024-01-17b/xinput/)::[error::*](https://docs.rs/thindx-xinput/0.0.0-2024-01-17b/xinput/error/index.html#constants)</code> (pre-existing non-`HRESULT` win32 error codes like XInput generally uses)
 
 ## Pre-fork `thindx`
 [docs.rs](https://docs.rs/thindx/0.0.0-unsound.5/thindx/xinput/) •
