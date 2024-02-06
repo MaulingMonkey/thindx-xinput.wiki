@@ -1,8 +1,8 @@
 
 #### API
-* [ ] expose secret by-ordinal functions
+* [x] expose secret by-ordinal functions (some remain `todo`)
 * [x] switch to `u32` user indicies
-* [ ] make audio dynamic/weak linking opt-in (by env var? should be controlled by app?)
+* [x] make audio dynamic/weak linking opt-in (by env var? should be controlled by app?)
 * [x] expose deadzone constants
 * [x] ~~provide deadzone utility functions~~ exposed constants instead
 * [x] ~~provide API for background thread driven xinput queries~~ I decided this was out of scope. <br>
@@ -22,6 +22,6 @@
 
 #### Testing
 * [ ] test on older windows
-* [ ] test on older xinput
+* [x] test on older xinput
 * [ ] test chatpads
 * [ ] test headsets
