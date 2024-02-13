@@ -3,15 +3,15 @@
 ~~crates.io~~ •
 github [tree](https://github.com/MaulingMonkey/thindx-xinput/tree/master),
 ~~release~~,
-[commits](https://github.com/MaulingMonkey/thindx-xinput/compare/0.0.0-2024-02-04...master)
+[commits](https://github.com/MaulingMonkey/thindx-xinput/compare/2024-02-04...master)
 *    ...
 
 ## 2024-02-04
 [docs.rs](https://docs.rs/thindx-xinput/0.0.0-2024-02-04/) •
 [crates.io](https://crates.io/crates/thindx-xinput/0.0.0-2024-02-04) •
-github [tree](https://github.com/MaulingMonkey/thindx-xinput/tree/0.0.0-2024-02-04),
-[release](https://github.com/MaulingMonkey/thindx-xinput/releases/tag/0.0.0-2024-02-04),
-[commits](https://github.com/MaulingMonkey/thindx-xinput/compare/0.0.0-2024-01-20...0.0.0-2024-02-04)
+github [tree](https://github.com/MaulingMonkey/thindx-xinput/tree/2024-02-04),
+[release](https://github.com/MaulingMonkey/thindx-xinput/releases/tag/2024-02-04),
+[commits](https://github.com/MaulingMonkey/thindx-xinput/compare/2024-01-20...2024-02-04)
 *   Introduced [`%THINDX_XINPUT%`](crate::_doc::versions) (build-time &amp; runtime), used it to vastly improve test coverage.
 *   Introduced [features](crate::_doc::features): `"undocumented"`, `"winapi-0-x"`, `"windows-0-xx"`, `"windows-sys-0-xx"`
 *   Lots of improved documentation
@@ -19,9 +19,9 @@ github [tree](https://github.com/MaulingMonkey/thindx-xinput/tree/0.0.0-2024-02-
 ## 2024-01-20
 [docs.rs](https://docs.rs/thindx-xinput/0.0.0-2024-01-20/) •
 [crates.io](https://crates.io/crates/thindx-xinput/0.0.0-2024-01-20) •
-github [tree](https://github.com/MaulingMonkey/thindx-xinput/tree/0.0.0-2024-01-20),
-[release](https://github.com/MaulingMonkey/thindx-xinput/releases/tag/0.0.0-2024-01-20),
-[commits](https://github.com/MaulingMonkey/thindx-xinput/compare/0.0.0-2024-01-17b...0.0.0-2024-01-20)
+github [tree](https://github.com/MaulingMonkey/thindx-xinput/tree/2024-01-20),
+[release](https://github.com/MaulingMonkey/thindx-xinput/releases/tag/2024-01-20),
+[commits](https://github.com/MaulingMonkey/thindx-xinput/compare/2024-01-17b...2024-01-20)
 *   ~~<code>[User](https://docs.rs/thindx-xinput/0.0.0-2024-01-17b/xinput/struct.User.html)</code>::*</code>~~ → `u8` / <code>[TryInto]&lt;[u32]&gt;</code> / <code>[xuser](https://docs.rs/thindx-xinput/0.0.0-2024-01-20/xinput/xuser/)::*</code>
 *   Added [`power_off_controller`](https://docs.rs/thindx-xinput/0.0.0-2024-01-20/xinput/fn.power_off_controller.html)
 *   Lots of examples / other doc improvements
@@ -29,17 +29,17 @@ github [tree](https://github.com/MaulingMonkey/thindx-xinput/tree/0.0.0-2024-01-
 ## 2024-01-17b
 [docs.rs](https://docs.rs/thindx-xinput/0.0.0-2024-01-17b/) •
 [crates.io](https://crates.io/crates/thindx-xinput/0.0.0-2024-01-17b) •
-github [tree](https://github.com/MaulingMonkey/thindx-xinput/tree/0.0.0-2024-01-17b),
-[release](https://github.com/MaulingMonkey/thindx-xinput/releases/tag/0.0.0-2024-01-17b),
-[commits](https://github.com/MaulingMonkey/thindx-xinput/compare/0.0.0-2024-01-17...0.0.0-2024-01-17b)
+github [tree](https://github.com/MaulingMonkey/thindx-xinput/tree/2024-01-17b),
+[release](https://github.com/MaulingMonkey/thindx-xinput/releases/tag/2024-01-17b),
+[commits](https://github.com/MaulingMonkey/thindx-xinput/compare/2024-01-17...2024-01-17b)
 *   Fixed packaging
 
 ## 2024-01-17
 ~~[docs.rs](https://docs.rs/thindx-xinput/0.0.0-2024-01-17/)~~ •
 [crates.io](https://crates.io/crates/thindx-xinput/0.0.0-2024-01-17) •
-github [tree](https://github.com/MaulingMonkey/thindx-xinput/tree/0.0.0-2024-01-17),
-[release](https://github.com/MaulingMonkey/thindx-xinput/releases/tag/0.0.0-2024-01-17),
-[commits](https://github.com/MaulingMonkey/thindx-xinput/compare/forked-from-thindx-here...0.0.0-2024-01-17)
+github [tree](https://github.com/MaulingMonkey/thindx-xinput/tree/2024-01-17),
+[release](https://github.com/MaulingMonkey/thindx-xinput/releases/tag/2024-01-17),
+[commits](https://github.com/MaulingMonkey/thindx-xinput/compare/forked-from-thindx-here...2024-01-17)
 *   Forked from <code>[thindx]</code>, culled a lot of code
 *   Bumped MSRV from 1.64.0 → 1.71.0 for automatic debug visualizers
 *   ~~[`Guid`](https://docs.rs/thindx/0.0.0-unsound.5/thindx/struct.Guid.html)~~ → [`DSoundAudioDeviceGuid`](https://docs.rs/thindx-xinput/0.0.0-2024-01-17b/xinput/struct.DSoundAudioDeviceGuid.html)
